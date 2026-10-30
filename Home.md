@@ -1,0 +1,1 @@
+Welcome to the Shattered Shield wiki. Shattered Shield is a medieval fantasy RPG: explore the world, take on quests, craft gear and consumables, and grow your character. This wiki explains how the game works, so new players can get into it fast. Pages coming here: Classes, Stats, Crafting, Enhancement, Buffs, and World Rules.
