@@ -35,3 +35,19 @@ Death works the same as in the RPG world: a 10 second countdown, then you respaw
 ## After the game
 
 When the game ends, a scoreboard is shown for 30 seconds. After that you are teleported back to in front of Lady Abbott in the RPG world, and you continue whatever you were doing before.
+
+## Embers
+
+Embers are the currency of battlegrounds. You earn them by fighting, and spend them on PvP gear at Blasque's shop near Lady Abbott.
+
+### Earning Embers
+
+- 10 Embers for each kill in a battleground.
+- 100 Embers bonus to each player on the winning team.
+- Losing teams keep their kill earnings, so every match progresses you.
+
+### Spending Embers
+
+PvP gear is bought from Blasque, the gold imp vendor near Lady Abbott. Prices climb as a set progression: rings are the cheapest entry point (around 2,000 to 3,000 Embers); necklaces and armor pieces climb progressively from there; weapons top the ladder at 20,000 Embers each, the final piece once you've completed your set.
+
+PvP weapons: The Gilded Talon (Magi staff), Duskthorn (Warrior sword), and a Ranger bow (name to come). All PvP weapons share the same gold glow, so PvP gear is recognizable from afar.
