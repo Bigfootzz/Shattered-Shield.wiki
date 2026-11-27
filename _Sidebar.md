@@ -13,3 +13,7 @@
 [World Rules](World-Rules)
 
 [Battlegrounds](Battlegrounds)
+
+**Add-Ons**
+
+[UI Buttons](UI-Buttons)
