@@ -17,3 +17,5 @@
 **Add-Ons**
 
 [UI Buttons](UI-Buttons)
+
+[Account Recovery](Account-Recovery)
