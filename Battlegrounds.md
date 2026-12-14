@@ -1,8 +1,6 @@
 # Battlegrounds
 
-> **IN DEVELOPMENT, NOT YET PLAYABLE.** This page describes the approved design for battlegrounds. It is not in the game yet.
-
-Battlegrounds are team battles you enter from the RPG world. They use the same game as the rest of Shattered Shield: RPG abilities only, third person, all spells, all the same systems. There are no first person guns or aiming in battlegrounds.
+Battlegrounds are team battles you enter from the shared RPG world, and they are the only place players can fight other players. Out in the open world, players cannot damage each other. They use the same game as the rest of Shattered Shield: RPG abilities only, third person, all spells, all the same systems. There are no first person guns or aiming in battlegrounds.
 
 ## How to enter
 
