@@ -46,6 +46,6 @@ Embers are the currency of battlegrounds. You earn them by fighting, and spend t
 
 ### Spending Embers
 
-PvP gear is bought from Blasque, the gold imp vendor near Lady Abbott. Prices climb as a set progression: rings are the cheapest entry point (around 2,000 to 3,000 Embers); necklaces and armor pieces climb progressively from there; weapons top the ladder at 20,000 Embers each, the final piece once you've completed your set.
+PvP gear is bought from Blasque, the goblin vendor near Lady Abbott. Prices climb as a set progression: rings are the cheapest entry point (around 2,000 to 3,000 Embers); necklaces and armor pieces climb progressively from there; weapons top the ladder at 20,000 Embers each, the final piece once you've completed your set.
 
 PvP weapons: The Gilded Talon (Magi staff), Duskthorn (Warrior sword), and Marrowstring (Ranger bow). All PvP weapons share the same gold glow, so PvP gear is recognizable from afar.
